@@ -1,4 +1,4 @@
-# @appneural/plugin-price
+# @appneural/cli-plugin-price
 
 plugin-price plugin for APPNEURAL CLI
 
